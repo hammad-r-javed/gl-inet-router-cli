@@ -1,2 +1,7 @@
-# gl-inet-router-cli
-CLI for Gl-iNet routers
+# Gl-iNet Router CLI
+
+## What?
+CLI for GL-iNet routers.
+
+# How?
+TODO
